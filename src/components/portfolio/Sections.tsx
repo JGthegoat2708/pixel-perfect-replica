@@ -33,7 +33,9 @@ export function Hero() {
           <span className="block overflow-hidden text-gradient">{letters(profile.lastName, 3.15)}</span>
         </h1>
         <div className="mt-8 flex h-10 items-center gap-3 overflow-hidden font-display text-xl md:text-3xl">
-          <span className="text-zone-muted">I am a</span>
+         <span className="text-zone-muted">
+  {/^(?:[aeiou]|ml\b)/i.test(profile.titles[i] ?? "") ? "I am an" : "I am a"}
+</span>
           <AnimatePresence mode="wait">
             <motion.span key={i} className="font-semibold text-primary" initial={{ y: 30, opacity: 0, filter: "blur(6px)" }} animate={{ y: 0, opacity: 1, filter: "blur(0px)" }} exit={{ y: -30, opacity: 0, filter: "blur(6px)" }} transition={spring}>
               {profile.titles[i]}

@@ -250,7 +250,7 @@ function Universe() {
       <SpaceDust />
       <Planet position={[-13, 6, -20]} radius={1.6} colors={["#6f8fd8", "#2c3f86"]} speed={0.08} />
       <Planet position={[15, -7, -30]} radius={2.6} colors={["#d9b98c", "#8a6440"]} ring speed={0.05} />
-      <Planet position={[-14, -9, -46]} radius={3.4} colors={["#7fc7d6", "#21607a"]} speed={0.04} />
+      <Planet position={[-34, -14, -46]} radius={3.4} colors={["#7fc7d6", "#21607a"]} speed={0.04} />
     </>
   );
 }
