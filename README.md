@@ -1,24 +1,19 @@
-# Pixel Perfect Replica
+# Jainam Golechha — Personal Digital Portfolio
 
-Implement exactly the screenshot and nothing else
+**Live Site:** https://jainamportfolio.jainamgolechha27.workers.dev  
+**Author:** Jainam Golechha (B.Tech CSE, JECRC University — `25BCON1659`)  
+**Course:** Prompt Engineering for C and C++ (`BCO610A`) — Module 3
 
-This project was built with [Lovable](https://lovable.dev).
+## Overview
+A responsive personal portfolio website built with AI-assisted development (Lovable) and deployed globally on Cloudflare Workers. It showcases my background, technical skills, projects, experience, certifications, and contact information.
 
-## Build with Lovable
+## Sections Included
+- **Hero:** Interactive 3D orbital visual with direct links to projects, resume, and contact.
+- **About & Skills:** Academic background at JECRC University and core technical stack.
+- **Projects & Experience:** Key development, AI/ML, and academic projects.
+- **Certifications & Contact:** Verified credentials and direct contact options.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a921709c-d32e-437a-8b44-28d76ae8c682).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Tech Stack & Deployment
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS
+- **Hosting & CI/CD:** Deployed via Cloudflare Workers (`workers.dev`) synced with GitHub
+- **Workflow:** Feature-branch development with AI-assisted Pull Requests and peer code review
